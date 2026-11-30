@@ -1,0 +1,11 @@
+{
+  // ORENEXIA website (orenexia.ai): static files in public/, served by the Cloudflare Worker "orenexia"
+  // in the founder's personal Cloudflare account (same account as erfanmaleki.com). Deploys on push to main.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "orenexia",
+  "compatibility_date": "2026-11-30",
+  "assets": {
+    "directory": "public",
+    "not_found_handling": "404-page"
+  }
+}
