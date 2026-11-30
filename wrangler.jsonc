@@ -7,5 +7,10 @@
   "assets": {
     "directory": "public",
     "not_found_handling": "404-page"
-  }
+  },
+  // Custom domains (zone orenexia.ai is in this same Cloudflare account; Google email records stay untouched)
+  "routes": [
+    { "pattern": "orenexia.ai", "custom_domain": true },
+    { "pattern": "www.orenexia.ai", "custom_domain": true }
+  ]
 }
